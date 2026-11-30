@@ -2,6 +2,9 @@
 
 Aplicação acadêmica para cadastrar receitas e despesas, acompanhar saldo, filtrar movimentações e visualizar despesas por categoria.
 
+## Integrantes
+- Kauê David Simões de Oliveira — RA: 251270
+
 ## Tecnologias
 Angular 20, Node.js, Express, Mongoose e MongoDB.
 
