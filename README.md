@@ -3,6 +3,7 @@
 Aplicação acadêmica para cadastrar receitas e despesas, acompanhar saldo, filtrar movimentações e visualizar despesas por categoria.
 
 ## Integrantes
+- Gabriel Henrique Fernandes Torres — RA: 251157
 - Kauê David Simões de Oliveira — RA: 251270
 
 ## Tecnologias
