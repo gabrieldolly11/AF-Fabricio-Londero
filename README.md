@@ -31,4 +31,5 @@ Acesse http://localhost:4200. A API usa http://localhost:3000/api/movimentacoes.
 GET para consultar, POST para cadastrar, PUT para editar e DELETE para excluir. As respostas são JSON. O saldo corresponde às receitas menos as despesas; o gráfico agrupa as despesas pelo valor de cada categoria.
 
 ## Testes
-Na pasta backend, execute `npm test` e, com a API e o MongoDB rodando, `npm run test:api`. Na pasta frontend, execute `npm run build`. A compilação e a integração com MongoDB ainda precisam ser verificadas antes da entrega.
+Na pasta backend, execute `npm test` e, com a API e o MongoDB rodando, `npm run test:api`. Na pasta frontend, execute `npm run build`. 
+Revisão de 30/11/2026: instalação do projeto pelo Angular CLI e compilação concluídas com sucesso; 10 testes de validação aprovados e teste de CRUD da API aprovado com MongoDB local.
